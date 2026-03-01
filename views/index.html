@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Express Vercel Starter - Node.js with plain HTML/CSS">
+  <title>Express Vercel Starter</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="/" class="logo">🚀 Express Starter</a>
+      <ul class="nav-links">
+        <li><a href="/" class="active">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/api/hello">API Demo</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="hero">
+    <div class="container">
+      <h1>Welcome to Express Vercel Starter</h1>
+      <p class="subtitle">Node.js + Express dengan HTML & CSS murni, siap deploy ke Vercel!</p>
+      
+      <div class="features">
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Serverless Ready</h3>
+          <p>Dioptimalkan untuk Vercel serverless functions</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📦</div>
+          <h3>Express.js</h3>
+          <p>Backend framework yang ringan dan powerful</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎨</div>
+          <h3>Plain HTML/CSS</h3>
+          <p>Tanpa framework frontend, murni dan sederhana</p>
+        </div>
+      </div>
+
+      <section class="api-demo">
+        <h2>API Demo</h2>
+        <p>Klik tombol untuk test API endpoint:</p>
+        <button id="testApiBtn" class="btn btn-primary">Test GET /api/hello</button>
+        <div id="apiResult" class="api-result"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Express Vercel Starter. Made with ❤️</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('testApiBtn').addEventListener('click', async () => {
+      const resultDiv = document.getElementById('apiResult');
+      resultDiv.innerHTML = '<p class="loading">Loading...</p>';
+      
+      try {
+        const response = await fetch('/api/hello');
+        const data = await response.json();
+        resultDiv.innerHTML = `
+          <pre>${JSON.stringify(data, null, 2)}</pre>
+        `;
+      } catch (error) {
+        resultDiv.innerHTML = `<p class="error">Error: ${error.message}</p>`;
+      }
+    });
+  </script>
+</body>
+</html>

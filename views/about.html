@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Express Vercel Starter</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="/" class="logo">🚀 Express Starter</a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/about" class="active">About</a></li>
+        <li><a href="/api/hello">API Demo</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="page-content">
+    <div class="container">
+      <h1>About This Project</h1>
+      
+      <section class="about-section">
+        <h2>📋 Apa Ini?</h2>
+        <p>
+          Ini adalah starter project untuk membangun aplikasi web menggunakan 
+          <strong>Node.js</strong> dan <strong>Express</strong> dengan HTML dan CSS murni.
+          Project ini sudah dikonfigurasi untuk deployment ke <strong>Vercel</strong> 
+          menggunakan serverless functions.
+        </p>
+      </section>
+
+      <section class="about-section">
+        <h2>📁 Struktur Folder</h2>
+        <div class="code-block">
+          <pre>
+project-root/
+├── api/
+│   └── index.js        # Express app (serverless entry)
+├── public/
+│   └── css/
+│       └── style.css   # Stylesheet
+├── views/
+│   ├── index.html      # Homepage
+│   ├── about.html      # About page
+│   └── 404.html        # Error page
+├── vercel.json         # Vercel configuration
+├── package.json        # Dependencies
+└── README.md           # Documentation
+          </pre>
+        </div>
+      </section>
+
+      <section class="about-section">
+        <h2>🛠️ Tech Stack</h2>
+        <ul class="tech-list">
+          <li><strong>Runtime:</strong> Node.js 18+</li>
+          <li><strong>Framework:</strong> Express.js</li>
+          <li><strong>Frontend:</strong> HTML5 + CSS3</li>
+          <li><strong>Deployment:</strong> Vercel Serverless</li>
+        </ul>
+      </section>
+
+      <a href="/" class="btn btn-secondary">← Kembali ke Home</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Express Vercel Starter. Made with ❤️</p>
+    </div>
+  </footer>
+</body>
+</html>
